@@ -1,0 +1,39 @@
+flavors:
+  dev:
+    app:
+      name: "Starter Kit Dev"
+    android:
+      applicationId: "com.carllix.flutter_starter_kit.dev"
+    ios:
+      bundleId: "com.carllix.flutterStarterKit.dev"
+
+  staging:
+    app:
+      name: "Starter Kit Staging"
+    android:
+      applicationId: "com.carllix.flutter_starter_kit.staging"
+    ios:
+      bundleId: "com.carllix.flutterStarterKit.staging"
+
+  production:
+    app:
+      name: "Starter Kit"
+    android:
+      applicationId: "com.carllix.flutter_starter_kit"
+    ios:
+      bundleId: "com.carllix.flutterStarterKit"
+
+instructions:
+  - assets:download
+  - assets:extract
+  - android:flavorizrGradle
+  - android:buildGradle
+  - android:androidManifest
+  - android:dummyAssets
+  - ios:xcconfig
+  - ios:buildTargets
+  - ios:schema
+  - ios:dummyAssets
+  - ios:plist
+  - ios:launchScreen
+  - assets:clean
