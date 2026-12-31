@@ -1,0 +1,10 @@
+{
+  "@@locale": "id",
+  "homeTitle": "Beranda",
+  "retry": "Coba lagi",
+  "errorOffline": "Tidak ada koneksi internet. Periksa jaringan, lalu coba lagi.",
+  "errorTimeout": "Server terlalu lama merespons. Coba lagi sebentar lagi.",
+  "errorUnauthorized": "Kamu tidak punya akses. Silakan masuk kembali.",
+  "errorServer": "Terjadi gangguan di server. Coba lagi nanti.",
+  "errorUnknown": "Terjadi kesalahan. Coba lagi."
+}

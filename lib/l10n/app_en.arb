@@ -1,0 +1,10 @@
+{
+  "@@locale": "en",
+  "homeTitle": "Home",
+  "retry": "Try again",
+  "errorOffline": "No internet connection. Check your network and try again.",
+  "errorTimeout": "The server took too long to respond. Try again in a moment.",
+  "errorUnauthorized": "You don't have access. Please sign in again.",
+  "errorServer": "Something went wrong on the server. Try again later.",
+  "errorUnknown": "Something went wrong. Try again."
+}
